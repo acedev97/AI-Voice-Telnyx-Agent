@@ -1,4 +1,4 @@
-# Telnyx Voice AI Lib Example
+# AI Voice Telnyx Agent
 
 This is an example project demonstrating how to use the Telnyx Voice AI library with React and TypeScript.
 It includes a simple setup with Vite, Tailwind CSS, and TypeScript configuration.
@@ -7,8 +7,8 @@ It includes a simple setup with Vite, Tailwind CSS, and TypeScript configuration
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/telnyx-ai-agent-lib-example.git
-   cd telnyx-ai-agent-lib-example
+   git clone https://github.com/your-username/AI-Voice-Telnyx-Agent.git
+   cd AI-agent-voice-telnyx
    ```
 2. Install dependencies:
    ```bash
